@@ -16,3 +16,9 @@ Also: HW Foundation 50 Under 50 in AI — 2026 Honoree.
 - [tokenecon](https://github.com/karmendra8386/agentic-ai-token-economics) — token-economics cost model and tiered routing for agents
 - [Agentic AI on AWS — Reference Architecture](https://github.com/karmendra8386/agentic-ai-aws-reference)
 - [mcplens](https://github.com/karmendra8386/mcplens) · [agent-cost-mcp-server](https://github.com/karmendra8386/agent-cost-mcp-server) · [PersistAIBench](https://github.com/karmendra8386/persistbench-bench)
+
+## Upstream contributions
+
+- **Apache Gravitino** — three merged PRs in the Python client ([#14544](https://github.com/apache/gravitino/pull/14544), [#14623](https://github.com/apache/gravitino/pull/14623), [#14806](https://github.com/apache/gravitino/pull/14806)), substantive PR reviews, and verified release-candidate votes on the dev list (MCP Gateway 0.1.0, Gravitino 2.0.0)
+- **Strands Agents SDK** — merged PRs in [harness-sdk](https://github.com/strands-agents/harness-sdk/pull/4853) and [samples](https://github.com/strands-agents/samples/pull/325)
+- **AWS Labs** — [agent-cost-mcp-server](https://github.com/karmendra8386/agent-cost-mcp-server) proposed for the official MCP collection ([RFC #4772](https://github.com/awslabs/mcp/issues/4772), [PR #4807](https://github.com/awslabs/mcp/pull/4807), in review); merged PR in [Amazon Bedrock AgentCore samples](https://github.com/awslabs/amazon-bedrock-agentcore-samples/pull/2235)
