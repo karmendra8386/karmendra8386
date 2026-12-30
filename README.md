@@ -63,6 +63,7 @@ I also write on [dev.to](https://dev.to/karmendra_pandey_43ac6983) (15 articles)
 ## Recognition
 
 - **DevOps Dozen 2026** — finalist in three categories (public vote closes Dec 31, 2026).
+- **HW Foundation 50 Under 50 in AI** — 2026 Honoree (inaugural class).
 - Talk proposals under review for 2027 (PyCon US, AGNTCon, DevOpsDays, FinOps X/Tokenomicon, VS Live!, Code for America Summit).
 
 ## Certifications
